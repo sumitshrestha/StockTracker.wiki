@@ -6,6 +6,7 @@ Backend Tasks.
 - Get status on symbol response object, status=1(new), 2(positive), 3(negative). Done
 - Create api to subscribe back to the list of configured Symbols. Pending
 - Autocomplete API. Pending.
+- Settings API for theme, it should be generic.
 
 UI Tasks.
 - Doing animations after getting positive and negative from top. Pending
